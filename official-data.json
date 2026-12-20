@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:38:20.062173+00:00",
+  "generatedAt": "2026-12-20T23:50:08.508758+00:00",
   "readings": [],
   "sources": [
     {
@@ -31,7 +31,7 @@
           "date": "12/18/2026"
         }
       ],
-      "fetched_at": "2026-12-20T20:38:20.062107+00:00",
+      "fetched_at": "2026-12-20T23:50:08.508698+00:00",
       "message": "River readings, when present, use PDRRMO-published thresholds only."
     },
     {
